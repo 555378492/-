@@ -1,1 +1,4 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">به JARVIS اجازه می‌دهد با دستور صوتی برنامه باز کند، روی صفحه بزند، اسکرول کند و دکمه‌های Back و Home را بزند. هیچ داده‌ای به بیرون از گوشی ارسال نمی‌شود.</string>
+</resources>
